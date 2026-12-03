@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="MONSTER — Unleash your style. A streetwear storefront concept.">
+  <title>MONSTER — Unleash Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="demo-ribbon">DEMO STORE <span aria-hidden="true">·</span> SAMPLE PRODUCTS ONLY</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="MONSTER home">MONSTER<span class="brand-mark">®</span></a>
+    <button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#top">Home</a><a href="#shop">Shop</a><a href="#categories" data-filter-link="men">Men</a>
+      <a href="#categories" data-filter-link="women">Women</a><a href="#story">About</a><a href="#footer">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" type="button" aria-label="Search products">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+      </button>
+      <button class="bag-button" type="button" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span>Bag</span><span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&amp;fit=crop&amp;w=2200&amp;q=88" alt="Streetwear model in a dark urban setting">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="lime-dot"></span> STREETWEAR, WITHOUT PERMISSION</p>
+        <h1 id="hero-title">NOT MADE<br>TO <em>FIT IN.</em></h1>
+        <p class="hero-copy">Discover your identity.<br>Wear your attitude.</p>
+        <div class="hero-ctas">
+          <a class="button button-lime" href="#shop">SHOP COLLECTION <span aria-hidden="true">↗</span></a>
+          <a class="text-link light-link" href="#arrivals">EXPLORE NEW ARRIVALS <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-side-note">NEW ENERGY. SAME RULES? NEVER.</div>
+      <div class="hero-index"><span>01</span> / 01</div>
+    </section>
+
+    <div class="ticker" aria-label="Unleash your style"><div class="ticker-track" aria-hidden="true">
+      <span>UNLEASH YOUR STYLE</span><b>✳</b><span>NO RULES. NO APOLOGIES.</span><b>✳</b><span>UNLEASH YOUR STYLE</span><b>✳</b><span>NO RULES. NO APOLOGIES.</span><b>✳</b>
+    </div></div>
+
+    <section class="section category-section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">FIND YOUR FREQUENCY</p><h2>SHOP BY <span>VIBE.</span></h2></div>
+        <p class="section-aside">Pieces for wherever<br>you’re headed.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-large" href="#shop" data-category="men">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Men's streetwear collection">
+          <span class="category-number">01 / COLLECTION</span><span class="category-title">MEN'S<br>COLLECTION <b>↗</b></span>
+        </a>
+        <a class="category-card category-large" href="#shop" data-category="women">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Women's contemporary streetwear">
+          <span class="category-number">02 / COLLECTION</span><span class="category-title">WOMEN'S<br>COLLECTION <b>↗</b></span>
+        </a>
+        <a class="category-card" href="#shop" data-category="tees">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=720&amp;q=82" alt="Oversized t-shirt">
+          <span class="category-number">03 / EVERYDAY ARMOUR</span><span class="category-title">OVERSIZED<br>TEES <b>↗</b></span>
+        </a>
+        <a class="category-card" href="#shop" data-category="hoodies">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&amp;fit=crop&amp;w=720&amp;q=82" alt="Streetwear hoodie">
+          <span class="category-number">04 / LAYER UP</span><span class="category-title">HOODIES &amp;<br>SWEATS <b>↗</b></span>
+        </a>
+        <a class="category-card" href="#shop" data-category="accessories">
+          <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&amp;fit=crop&amp;w=720&amp;q=82" alt="Streetwear cap accessory">
+          <span class="category-number">05 / THE FINISHING TOUCH</span><span class="category-title">ACCESSORIES <b>↗</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section product-section" id="shop">
+      <div class="section-heading product-heading" id="arrivals">
+        <div><p class="eyebrow">THE LATEST DROP <span class="lime-dot"></span></p><h2>NEW <span>ARRIVALS.</span></h2></div>
+        <a class="text-link light-link" href="#shop">VIEW ALL <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="search-panel" hidden>
+        <label for="product-search">SEARCH THE DROP</label>
+        <input id="product-search" type="search" placeholder="Try “oversized tee”">
+        <button type="button" class="search-close icon-button" aria-label="Close search">×</button>
+      </div>
+      <div class="filter-row">
+        <div class="filter-list" role="group" aria-label="Filter products by category">
+          <button class="filter-chip is-active" type="button" data-filter="all">ALL PIECES</button>
+          <button class="filter-chip" type="button" data-filter="men">MEN</button>
+          <button class="filter-chip" type="button" data-filter="women">WOMEN</button>
+          <button class="filter-chip" type="button" data-filter="tees">TEES</button>
+          <button class="filter-chip" type="button" data-filter="hoodies">HOODIES</button>
+          <button class="filter-chip" type="button" data-filter="accessories">ACCESSORIES</button>
+        </div>
+        <span class="demo-note">DEMO PRODUCTS · NOT FOR SALE</span>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="no-results" hidden>No pieces match that search. Try another word.</p>
+      <div class="centered-cta"><a class="button button-outline" href="#categories">EXPLORE ALL CATEGORIES <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="bestseller-section">
+      <div class="bestseller-visual">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Bold layered streetwear editorial">
+        <div class="bestseller-overlay"><p class="eyebrow"><span class="lime-dot"></span> THE CROWD FAVOURITES</p><h2>WORN<br>ON <em>REPEAT.</em></h2><a class="button button-lime" href="#bestsellers">SHOP BESTSELLERS <span aria-hidden="true">↗</span></a></div>
+        <span class="vertical-label">MONSTER / SELECTED WORKS</span>
+      </div>
+      <div class="bestseller-content" id="bestsellers">
+        <div class="bestseller-heading"><div><p class="eyebrow dark-eyebrow">MOST WANTED</p><h2>BEST<br>SELLERS<span>.</span></h2></div><div class="slider-controls"><button class="slide-button best-prev" type="button" aria-label="Previous products">←</button><button class="slide-button best-next" type="button" aria-label="Next products">→</button></div></div>
+        <div class="best-grid" id="best-grid"></div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image-wrap"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Model expressing individuality through fashion"><span class="story-image-caption">BE YOUR OWN REFERENCE.</span></div>
+      <div class="story-copy">
+        <p class="eyebrow dark-eyebrow">A STATE OF MIND</p>
+        <h2>MORE THAN<br>JUST <span>CLOTHING.</span></h2>
+        <p>Style isn’t about fitting a mould. It’s about making your own. MONSTER is a streetwear concept built around individuality, confidence, and the culture that keeps moving forward.</p>
+        <p>No borrowed rules. No permission slips. Just pieces that let you show up exactly as you are.</p>
+        <a class="text-link" href="#footer">GET TO KNOW US <span aria-hidden="true">↗</span></a>
+        <div class="story-stamp" aria-hidden="true">OWN<br>YOUR<br>SPACE<span>✳</span></div>
+      </div>
+    </section>
+
+    <section class="instagram-section">
+      <div class="instagram-heading"><div><p class="eyebrow dark-eyebrow">OUT THERE, IN THE WILD</p><h2>THE MONSTER <span>FEED.</span></h2></div><a class="text-link" href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer">@MONSTER__CLOTHING__ ↗</a></div>
+      <div class="instagram-grid">
+        <a href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer" aria-label="Visit MONSTER on Instagram"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Streetwear look from the MONSTER-style gallery"><span>↗</span></a>
+        <a href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer" aria-label="Visit MONSTER on Instagram"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Fashion-forward city look"><span>↗</span></a>
+        <a href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer" aria-label="Visit MONSTER on Instagram"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Casual streetwear editorial"><span>↗</span></a>
+        <a href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer" aria-label="Visit MONSTER on Instagram"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Contemporary fashion portrait"><span>↗</span></a>
+        <a href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer" aria-label="Visit MONSTER on Instagram"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Street-inspired outfit detail"><span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="newsletter-mark" aria-hidden="true">M.</div>
+      <div class="newsletter-copy"><p class="eyebrow"><span class="lime-dot"></span> THE GOOD STUFF, OCCASIONALLY</p><h2>GET IN<br>ON THE <em>DROP.</em></h2><p>New pieces, fresh inspiration. No noise.</p></div>
+      <form class="newsletter-form">
+        <label for="newsletter-email">YOUR EMAIL ADDRESS</label>
+        <div class="newsletter-input-row"><input id="newsletter-email" type="email" placeholder="you@somewhere.com" required><button type="submit" aria-label="Join newsletter">↗</button></div>
+        <p class="newsletter-feedback" aria-live="polite">Demo only — your email won’t be saved or sent.</p>
+        <p class="newsletter-fineprint">By joining, you agree to our demo privacy policy. Unsubscribe whenever.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="#top">MONSTER<span class="brand-mark">®</span></a><p>UNLEASH YOUR STYLE.</p><a class="instagram-link" href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer">INSTAGRAM <span>↗</span></a></div>
+      <div class="footer-column"><h3>EXPLORE</h3><a href="#shop">Shop all</a><a href="#categories">Men</a><a href="#categories">Women</a><a href="#bestsellers">Best sellers</a></div>
+      <div class="footer-column"><h3>THE BRAND</h3><a href="#story">Our point of view</a><a href="https://www.instagram.com/monster__clothing__/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#footer">Contact</a></div>
+      <div class="footer-column footer-contact"><h3>SAY HELLO</h3><a href="mailto:hello@example.com">hello@example.com</a><span>Business contact placeholder</span><h3>LOCATION</h3><span>Location coming soon</span><a href="#footer">Privacy policy (demo)</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="current-year"></span> MONSTER. DEMO CONCEPT BY HYPERION TECHNOLOGIES.</span><span>ALL PRODUCTS &amp; PRICES SHOWN ARE FOR DEMONSTRATION ONLY.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="drawer-scrim" hidden></div>
+  <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow dark-eyebrow">YOUR PICKS</p><h2>THE BAG <span class="drawer-count">(0)</span></h2></div><button class="drawer-close icon-button" type="button" aria-label="Close shopping bag">×</button></div>
+    <p class="cart-demo-note">Demo cart only — checkout is not available.</p>
+    <div class="cart-items"></div>
+    <div class="cart-empty"><span>✳</span><h3>NOTHING IN HERE.<br>YET.</h3><p>Your next favourite is out there.</p><button class="button button-dark continue-shopping" type="button">KEEP EXPLORING ↗</button></div>
+    <div class="cart-summary" hidden><div class="subtotal-row"><span>SUBTOTAL</span><strong>₹<span class="subtotal">0</span></strong></div><p>Shipping &amp; taxes calculated at checkout.</p><button class="button button-dark checkout-demo" type="button">DEMO CHECKOUT</button><p class="checkout-feedback" aria-live="polite"></p></div>
+  </aside>
+
+  <dialog class="quick-view-modal" aria-labelledby="quick-title">
+    <button class="modal-close icon-button" type="button" aria-label="Close quick view">×</button>
+    <div class="quick-view-content"></div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
